@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audiophile | კატალოგი</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">audiophile</div>
+    <ul class="nav-links">
+      <li><a href="index.html">მთავარი</a></li>
+      <li><a href="catalog.html">კატალოგი</a></li>
+      <li><a href="contact.html">კონტაქტი</a></li>
+      <li><a href="cart.html">კალათა<span class="cart-count" id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1 style="margin-bottom: 18px;">პროდუქტების კატალოგი</h1>
+  <p style="margin-bottom: 18px; color: #444444; font-size: 14px;">
+    ქვემოთ მოცემულია ჩვენი პროდუქციის ჩამონათვალი, გამოიყენეთ ძებნა და ფილტრები.
+  </p>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="მოძებნე პროდუქტი სახელით...">
+    <button id="searchBtn">ძებნა</button>
+  </div>
+
+  <div class="category-filters" id="categoryFilters">
+    <button data-category="all" class="active">ყველა</button>
+    <button data-category="headphones">Headphones</button>
+    <button data-category="speakers">Speakers</button>
+    <button data-category="earphones">Earphones</button>
+  </div>
+
+  <div id="productGrid" class="product-grid"></div>
+  <p id="statusMessage" class="status-message"></p>
+</main>
+
+<footer>
+  <p>&copy; 2026 audiophile. ყველა უფლება დაცულია.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audiophile | კონტაქტი</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">audiophile</div>
+    <ul class="nav-links">
+      <li><a href="index.html">მთავარი</a></li>
+      <li><a href="catalog.html">კატალოგი</a></li>
+      <li><a href="contact.html">კონტაქტი</a></li>
+      <li><a href="cart.html">კალათა<span class="cart-count" id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1 style="margin-bottom: 18px;">დაგვიკავშირდით</h1>
+
+  <div class="form-box">
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="nameInput">სახელი</label>
+        <input type="text" id="nameInput" name="name" placeholder="მაგ. გიორგი გიორგაძე">
+        <span class="error-text" id="nameError">გთხოვთ შეიყვანოთ სახელი</span>
+      </div>
+
+      <div class="form-group">
+        <label for="emailInput">ელ. ფოსტა</label>
+        <input type="text" id="emailInput" name="email" placeholder="მაგ. example@mail.com">
+        <span class="error-text" id="emailError">გთხოვთ შეიყვანოთ სწორი ელ. ფოსტა</span>
+      </div>
+
+      <div class="form-group">
+        <label for="messageInput">შეტყობინება</label>
+        <textarea id="messageInput" name="message" rows="5" placeholder="დაწერეთ თქვენი შეტყობინება აქ..."></textarea>
+      </div>
+
+      <button type="submit" class="btn">გაგზავნა</button>
+      <p class="success-text" id="successMessage">შეტყობინება წარმატებით გაიგზავნა</p>
+    </form>
+  </div>
+
+  <div class="address-box">
+    <h3>ჩვენი მისამართი</h3>
+    <p>ბიზნეს ტექნოლოგიების უნივერსიტეტი (BTU)</p>
+    <p>თბილისი, საქართველო</p>
+    <p>ტელეფონი: +995 555 00 00 00</p>
+    <p>ელ. ფოსტა: info@audiophile.ge</p>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 audiophile. ყველა უფლება მართლა დაცულია.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

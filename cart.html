@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audiophile | კალათა</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">audiophile</div>
+    <ul class="nav-links">
+      <li><a href="index.html">მთავარი</a></li>
+      <li><a href="catalog.html">კატალოგი</a></li>
+      <li><a href="contact.html">კონტაქტი</a></li>
+      <li><a href="cart.html">კალათა<span class="cart-count" id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1 style="margin-bottom: 18px;">კალათა</h1>
+
+  <div id="cartContent"></div>
+
+  <div class="cart-summary" id="cartSummary" style="display: none; margin-top: 20px;">
+    <span class="total" id="cartTotal">ჯამი: $0</span>
+    <button class="btn" id="checkoutBtn">შეკვეთის დასრულება</button>
+  </div>
+
+  <p class="success-text" id="checkoutMessage">შეკვეთა წარმატებით გაფორმდა, გმადლობთ</p>
+</main>
+
+<footer>
+  <p>&copy; 2026 audiophile. ყველა უფლება დაცულია.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
